@@ -2,9 +2,9 @@
 
 Earn **50% instant lifetime commission** promoting enterprise-grade digital operating systems, standard operating procedures (SOPs), legal contracts, and automation frameworks.
 
-[![Affiliate Commission](https://img.shields.io/badge/Commission-50%25_Flat_Rate-success.svg)](https://whop.com/digital-super-market/)
-[![Products Available](https://img.shields.io/badge/Catalog-100_Active_Kits-blue.svg)](https://whop.com/digital-super-market/)
-[![Payouts](https://img.shields.io/badge/Payouts-Automated_by_Whop-orange.svg)](https://whop.com/digital-super-market/)
+[![Affiliate Commission](https://img.shields.io/badge/Commission-50%25_Flat_Rate-success.svg)](https://whop.com/digital-super-market-2/)
+[![Products Available](https://img.shields.io/badge/Catalog-100_Active_Kits-blue.svg)](https://whop.com/digital-super-market-2/)
+[![Payouts](https://img.shields.io/badge/Payouts-Automated_by_Whop-orange.svg)](https://whop.com/digital-super-market-2/)
 
 ---
 
@@ -27,7 +27,7 @@ Every single product in our catalog of 100 digital assets pays you **50% of the 
 
 ## 🚀 How to Start in 60 Seconds (Zero Approval Friction)
 
-1. **Visit Any Product or Store:** Go to [Digital Super Market on Whop](https://whop.com/digital-super-market/).
+1. **Visit Any Product or Store:** Go to [Digital Super Market on Whop](https://whop.com/digital-super-market-2/).
 2. **Access Whop Dashboard:** In your Whop account, head to **Affiliates / Promote**.
 3. **Generate Your Link:** Click "Create Link" on Digital Super Market or any specific product plan.
 4. **Distribute & Collect:** Share your link using our pre-written swipe files below. Whop automatically tracks cookies and pays your 50% cut directly to your linked bank account or payout method.
